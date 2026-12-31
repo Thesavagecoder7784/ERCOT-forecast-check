@@ -1,0 +1,16 @@
+source,period,measure,days,ercot_score,ercot_ci_low,ercot_ci_high,shuffle_p,forecast_size_rule,earlier_miss_score,gap_vs_earlier_miss,gap_vs_earlier_miss_ci_low,gap_vs_earlier_miss_ci_high,gap_vs_earlier_miss_p,forecast_size_score,gap_vs_forecast_size,gap_vs_forecast_size_ci_low,gap_vs_forecast_size_ci_high,gap_vs_forecast_size_p,verdict
+solar,Evening peak,mw,14,0.2067,0.1132,0.4523,0.6497,small forecast = High,0.2067,0.0,-0.207,0.207,0.5873,0.2067,0.0,-0.1033,0.1276,0.6438,too few days to say
+solar,Evening peak,pct,14,0.2067,0.1132,0.4523,0.6497,small forecast = High,0.2067,0.0,-0.207,0.207,0.5873,0.2067,0.0,-0.1033,0.1276,0.6438,too few days to say
+solar,Morning peak,mw,14,0.3146,-0.2403,0.8189,0.1358,small forecast = High,-0.005,0.3196,-0.4892,1.0533,0.216,0.4026,-0.0881,-0.3635,0.1743,0.8218,too few days to say
+solar,Morning peak,pct,14,0.3271,-0.2499,0.8244,0.1248,small forecast = High,-0.005,0.3322,-0.5068,1.0969,0.222,0.4731,-0.146,-0.4611,0.0843,0.9079,too few days to say
+solar,Off peak,mw,135,,,,,small forecast = High,,,,,,,,,,,cannot test: ERCOT gave every day the same rating
+solar,On peak,mw,135,0.2642,0.0928,0.4261,0.0004,small forecast = High,0.0119,0.2523,0.0171,0.4981,0.017,0.15,0.1143,-0.0282,0.2578,0.0555,linked to misses; beats earlier miss; not clearly better than forecast size
+solar,On peak,pct,135,0.3982,0.232,0.5425,0.0002,small forecast = High,-0.0196,0.4177,0.1953,0.642,0.0,0.3286,0.0696,-0.0619,0.2081,0.1465,linked to misses; beats earlier miss; not clearly better than forecast size
+wind,Evening peak,mw,14,-0.1332,-0.6344,0.465,0.6931,big forecast = High,0.5327,-0.6659,-1.3121,0.1426,0.9429,0.1998,-0.333,-1.06,0.5791,0.7739,too few days to say
+wind,Evening peak,pct,14,0.0333,-0.6165,0.6825,0.4829,small forecast = High,0.2997,-0.2664,-1.3288,1.0173,0.6876,0.0666,-0.0333,-0.7869,0.7846,0.5255,too few days to say
+wind,Morning peak,mw,14,-0.0791,-0.6192,0.5142,0.6261,small forecast = High,-0.0075,-0.0715,-0.7514,0.7169,0.577,0.4254,-0.5045,-1.3519,0.5876,0.8415,too few days to say
+wind,Morning peak,pct,14,-0.192,-0.7343,0.4113,0.771,small forecast = High,-0.3012,0.1092,-0.7184,0.9059,0.3995,0.5383,-0.7303,-1.5237,0.3594,0.923,too few days to say
+wind,Off peak,mw,135,0.1068,-0.0804,0.2837,0.1058,big forecast = High,0.1184,-0.0116,-0.2781,0.2447,0.5345,0.2274,-0.1206,-0.3543,0.1042,0.8475,no clear link between rating and miss
+wind,Off peak,pct,135,0.0669,-0.1131,0.2454,0.208,big forecast = High,-0.0096,0.0765,-0.1736,0.3248,0.266,0.0069,0.06,-0.1753,0.2905,0.307,no clear link between rating and miss
+wind,On peak,mw,135,0.1277,-0.0419,0.2951,0.0652,big forecast = High,0.0856,0.0421,-0.2034,0.2811,0.3725,0.1541,-0.0264,-0.2498,0.1954,0.5965,no clear link between rating and miss
+wind,On peak,pct,135,-0.0019,-0.174,0.1628,0.4929,small forecast = High,0.1098,-0.1117,-0.3642,0.1447,0.805,0.2911,-0.293,-0.5402,-0.0478,0.988,no clear link between rating and miss

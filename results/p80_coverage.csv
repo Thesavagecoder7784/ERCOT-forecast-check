@@ -1,0 +1,58 @@
+source,slice,value,hours,days,hit_rate,ci_low,ci_high,hit_rate_hsl,hit_rate_gen,verdict,avg_shortfall_mw_when_missed
+wind,overall,all,5376,224,0.8361,0.8099,0.8612,0.8352,0.7076,over-cautious,1066.0471
+wind,hour_ending,1,224,224,0.7902,0.7366,0.8393,0.7902,0.692,consistent with 80%,1127.8968
+wind,hour_ending,2,224,224,0.7902,0.7366,0.8438,0.7902,0.6607,consistent with 80%,1251.6706
+wind,hour_ending,3,224,224,0.7812,0.7277,0.8348,0.7812,0.6518,consistent with 80%,1313.9339
+wind,hour_ending,4,224,224,0.7902,0.7366,0.8438,0.7902,0.6652,consistent with 80%,1457.553
+wind,hour_ending,5,224,224,0.7991,0.7455,0.8482,0.7991,0.692,consistent with 80%,1484.6409
+wind,hour_ending,6,224,224,0.8348,0.7857,0.8839,0.8348,0.692,consistent with 80%,1423.3508
+wind,hour_ending,7,224,224,0.8438,0.7946,0.8884,0.8438,0.7634,consistent with 80%,1167.0694
+wind,hour_ending,8,224,224,0.8705,0.8259,0.9107,0.8705,0.7946,over-cautious,1000.7555
+wind,hour_ending,9,224,224,0.8214,0.7679,0.8705,0.8214,0.6562,consistent with 80%,960.51
+wind,hour_ending,10,224,224,0.8348,0.7857,0.8839,0.8348,0.6295,consistent with 80%,1039.537
+wind,hour_ending,11,224,224,0.875,0.8304,0.9152,0.875,0.6964,over-cautious,943.6279
+wind,hour_ending,12,224,224,0.875,0.8259,0.9152,0.875,0.7098,over-cautious,860.6007
+wind,hour_ending,13,224,224,0.8661,0.8214,0.9107,0.8661,0.7009,over-cautious,810.7103
+wind,hour_ending,14,224,224,0.8616,0.8125,0.9062,0.8616,0.6964,over-cautious,669.1265
+wind,hour_ending,15,224,224,0.8527,0.8079,0.8973,0.8527,0.6786,over-cautious,728.3561
+wind,hour_ending,16,224,224,0.8661,0.8214,0.9107,0.8616,0.692,over-cautious,710.0507
+wind,hour_ending,17,224,224,0.8571,0.8125,0.9018,0.8571,0.7054,over-cautious,780.6681
+wind,hour_ending,18,224,224,0.808,0.7588,0.8571,0.808,0.692,consistent with 80%,888.2707
+wind,hour_ending,19,224,224,0.808,0.7545,0.8571,0.7991,0.7009,consistent with 80%,872.5077
+wind,hour_ending,20,224,224,0.8527,0.8036,0.8973,0.8482,0.7812,over-cautious,1065.893
+wind,hour_ending,21,224,224,0.8259,0.7723,0.875,0.8214,0.7679,consistent with 80%,1001.5621
+wind,hour_ending,22,224,224,0.8482,0.7991,0.8929,0.8482,0.7589,consistent with 80%,1017.2879
+wind,hour_ending,23,224,224,0.8616,0.817,0.9062,0.8616,0.7589,over-cautious,1151.8035
+wind,hour_ending,24,224,224,0.8527,0.8036,0.8973,0.8527,0.7455,over-cautious,1275.4779
+wind,month,5,384,16,0.9036,0.8203,0.9688,0.9036,0.8073,over-cautious,1126.0097
+wind,month,6,720,30,0.7792,0.7042,0.8486,0.7778,0.6083,consistent with 80%,1504.808
+wind,month,7,744,31,0.8562,0.7984,0.9032,0.8548,0.7634,consistent with 80%,650.003
+wind,month,8,744,31,0.8427,0.7594,0.9086,0.8427,0.7272,consistent with 80%,1123.4869
+wind,month,9,720,30,0.8806,0.7986,0.95,0.8792,0.7972,consistent with 80%,973.3036
+wind,month,10,744,31,0.8145,0.7285,0.8911,0.8132,0.6868,consistent with 80%,906.3341
+wind,month,11,720,30,0.8611,0.7889,0.9236,0.8611,0.7333,consistent with 80%,888.3884
+wind,month,12,600,25,0.7717,0.6883,0.845,0.77,0.5567,consistent with 80%,1165.294
+solar,overall,all,2896,224,0.982,0.9745,0.9893,0.9247,0.9579,over-cautious,353.5188
+solar,hour_ending,7,50,50,0.6,0.46,0.74,0.0,0.6,over-promises,37.736
+solar,hour_ending,8,214,214,0.9439,0.9112,0.972,0.3785,0.9439,over-cautious,221.1408
+solar,hour_ending,9,224,224,0.9688,0.942,0.9911,0.9375,0.9688,over-cautious,520.1871
+solar,hour_ending,10,224,224,0.9821,0.9643,0.9955,0.9598,0.9732,over-cautious,1134.17
+solar,hour_ending,11,224,224,0.9911,0.9777,1.0,0.9821,0.9554,over-cautious,1750.54
+solar,hour_ending,12,224,224,0.9955,0.9866,1.0,0.9911,0.9509,over-cautious,1265.89
+solar,hour_ending,13,224,224,0.9911,0.9777,1.0,0.9911,0.9554,over-cautious,243.905
+solar,hour_ending,14,224,224,1.0,1.0,1.0,1.0,0.9554,over-cautious,0.0
+solar,hour_ending,15,224,224,1.0,1.0,1.0,1.0,0.9554,over-cautious,0.0
+solar,hour_ending,16,224,224,1.0,1.0,1.0,1.0,0.9777,over-cautious,0.0
+solar,hour_ending,17,224,224,1.0,1.0,1.0,1.0,0.9911,over-cautious,0.0
+solar,hour_ending,18,224,224,0.9955,0.9866,1.0,0.9955,0.9866,over-cautious,40.15
+solar,hour_ending,19,169,169,0.9941,0.9822,1.0,0.9941,0.9882,over-cautious,1169.31
+solar,hour_ending,20,128,128,0.9922,0.9766,1.0,0.9922,0.9844,over-cautious,224.37
+solar,hour_ending,21,95,95,0.9895,0.9684,1.0,0.9895,0.8737,over-cautious,107.97
+solar,month,5,233,16,0.9657,0.9394,0.9872,0.927,0.9571,over-cautious,177.0425
+solar,month,6,449,30,0.9354,0.9042,0.9644,0.8664,0.8931,over-cautious,280.7359
+solar,month,7,446,31,0.9978,0.9932,1.0,0.9372,0.9955,over-cautious,52.81
+solar,month,8,421,31,0.9976,0.9928,1.0,0.9335,0.9857,over-cautious,66.73
+solar,month,9,380,30,1.0,1.0,1.0,0.9211,1.0,over-cautious,0.0
+solar,month,10,363,31,0.9752,0.9447,0.9972,0.9174,0.9559,over-cautious,454.9033
+solar,month,11,330,30,1.0,1.0,1.0,0.9848,0.9727,over-cautious,0.0
+solar,month,12,274,25,0.9854,0.956,1.0,0.927,0.8869,over-cautious,1152.9075

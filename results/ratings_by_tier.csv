@@ -1,0 +1,136 @@
+source,period,measure,rater,tier,days,mean_miss,ci_low,ci_high,median_miss,share_under_1500,share_over_3000
+solar,Evening peak,mw,ERCOT,Low,5,0.0,0.0,0.0,0.0,1.0,0.0
+solar,Evening peak,mw,ERCOT,Medium,9,75.439,0.0,226.317,0.0,1.0,0.0
+solar,Evening peak,mw,ERCOT,High,0,,,,,,
+solar,Evening peak,mw,Earlier miss,Low,5,0.0,0.0,0.0,0.0,1.0,0.0
+solar,Evening peak,mw,Earlier miss,Medium,9,75.439,0.0,226.317,0.0,1.0,0.0
+solar,Evening peak,mw,Earlier miss,High,0,,,,,,
+solar,Evening peak,mw,Forecast size,Low,5,0.0,0.0,0.0,0.0,1.0,0.0
+solar,Evening peak,mw,Forecast size,Medium,9,75.439,0.0,226.317,0.0,1.0,0.0
+solar,Evening peak,mw,Forecast size,High,0,,,,,,
+solar,Evening peak,pct,ERCOT,Low,5,0.0,0.0,0.0,0.0,,
+solar,Evening peak,pct,ERCOT,Medium,9,0.723,0.0,2.17,0.0,,
+solar,Evening peak,pct,ERCOT,High,0,,,,,,
+solar,Evening peak,pct,Earlier miss,Low,5,0.0,0.0,0.0,0.0,,
+solar,Evening peak,pct,Earlier miss,Medium,9,0.723,0.0,2.17,0.0,,
+solar,Evening peak,pct,Earlier miss,High,0,,,,,,
+solar,Evening peak,pct,Forecast size,Low,5,0.0,0.0,0.0,0.0,,
+solar,Evening peak,pct,Forecast size,Medium,9,0.723,0.0,2.17,0.0,,
+solar,Evening peak,pct,Forecast size,High,0,,,,,,
+solar,Morning peak,mw,ERCOT,Low,8,170.423,20.509,424.614,2.285,1.0,0.0
+solar,Morning peak,mw,ERCOT,Medium,3,460.163,121.12,829.6,429.77,1.0,0.0
+solar,Morning peak,mw,ERCOT,High,3,565.347,0.0,1550.98,145.06,0.667,0.0
+solar,Morning peak,mw,Earlier miss,Low,8,283.981,56.157,570.456,133.09,1.0,0.0
+solar,Morning peak,mw,Earlier miss,Medium,3,516.993,0.0,1550.98,0.0,0.667,0.0
+solar,Morning peak,mw,Earlier miss,High,3,205.693,0.0,429.77,187.31,1.0,0.0
+solar,Morning peak,mw,Forecast size,Low,8,168.046,18.133,424.614,2.285,1.0,0.0
+solar,Morning peak,mw,Forecast size,Medium,3,238.32,121.12,429.77,164.07,1.0,0.0
+solar,Morning peak,mw,Forecast size,High,3,793.527,0.0,1550.98,829.6,0.667,0.0
+solar,Morning peak,pct,ERCOT,Low,8,0.675,0.085,1.671,0.009,,
+solar,Morning peak,pct,ERCOT,Medium,3,2.316,0.601,4.62,1.726,,
+solar,Morning peak,pct,ERCOT,High,3,3.704,0.0,10.513,0.598,,
+solar,Morning peak,pct,Earlier miss,Low,8,1.311,0.239,2.717,0.6,,
+solar,Morning peak,pct,Earlier miss,Medium,3,3.504,0.0,10.513,0.0,,
+solar,Morning peak,pct,Earlier miss,High,3,0.82,0.0,1.726,0.735,,
+solar,Morning peak,pct,Forecast size,Low,8,0.664,0.075,1.671,0.009,,
+solar,Morning peak,pct,Forecast size,Medium,3,1.003,0.601,1.726,0.682,,
+solar,Morning peak,pct,Forecast size,High,3,5.044,0.0,10.513,4.62,,
+solar,Off peak,mw,ERCOT,Low,135,0.0,0.0,0.0,0.0,1.0,0.0
+solar,Off peak,mw,ERCOT,Medium,0,,,,,,
+solar,Off peak,mw,ERCOT,High,0,,,,,,
+solar,Off peak,mw,Earlier miss,Low,135,0.0,0.0,0.0,0.0,1.0,0.0
+solar,Off peak,mw,Earlier miss,Medium,0,,,,,,
+solar,Off peak,mw,Earlier miss,High,0,,,,,,
+solar,Off peak,mw,Forecast size,Low,135,0.0,0.0,0.0,0.0,1.0,0.0
+solar,Off peak,mw,Forecast size,Medium,0,,,,,,
+solar,Off peak,mw,Forecast size,High,0,,,,,,
+solar,On peak,mw,ERCOT,Low,24,1108.38,593.436,1670.581,679.27,0.792,0.167
+solar,On peak,mw,ERCOT,Medium,58,1815.538,1477.488,2170.29,1763.9,0.414,0.224
+solar,On peak,mw,ERCOT,High,53,2269.506,1831.311,2737.347,2138.47,0.377,0.245
+solar,On peak,mw,Earlier miss,Low,24,1776.675,1308.704,2281.141,1806.485,0.458,0.125
+solar,On peak,mw,Earlier miss,Medium,58,1842.032,1459.562,2247.843,1690.57,0.448,0.172
+solar,On peak,mw,Earlier miss,High,53,1937.888,1514.648,2388.69,1502.17,0.491,0.321
+solar,On peak,mw,Forecast size,Low,24,1834.581,1289.242,2384.683,1604.595,0.458,0.25
+solar,On peak,mw,Forecast size,Medium,58,1508.792,1163.757,1866.489,1133.285,0.569,0.155
+solar,On peak,mw,Forecast size,High,53,2276.344,1835.051,2730.402,2138.47,0.358,0.283
+solar,On peak,pct,ERCOT,Low,24,3.33,1.819,4.983,2.17,,
+solar,On peak,pct,ERCOT,Medium,58,5.84,4.745,7.014,5.63,,
+solar,On peak,pct,ERCOT,High,53,10.544,8.383,12.866,8.415,,
+solar,On peak,pct,Earlier miss,Low,24,7.752,5.1,11.053,5.916,,
+solar,On peak,pct,Earlier miss,Medium,58,7.297,5.766,9.05,6.842,,
+solar,On peak,pct,Earlier miss,High,53,6.948,5.247,8.957,5.588,,
+solar,On peak,pct,Forecast size,Low,24,5.411,3.799,7.045,4.815,,
+solar,On peak,pct,Forecast size,Medium,58,4.811,3.718,5.941,3.518,,
+solar,On peak,pct,Forecast size,High,53,10.728,8.644,12.912,9.085,,
+wind,Evening peak,mw,ERCOT,Low,2,1768.335,718.65,2818.02,1768.335,0.5,0.0
+wind,Evening peak,mw,ERCOT,Medium,10,1660.321,986.349,2300.122,1720.44,0.4,0.1
+wind,Evening peak,mw,ERCOT,High,2,1086.415,0.0,2172.83,1086.415,0.5,0.0
+wind,Evening peak,mw,Earlier miss,Low,2,0.0,0.0,0.0,0.0,1.0,0.0
+wind,Evening peak,mw,Earlier miss,Medium,10,1779.904,1165.153,2405.707,1720.44,0.4,0.1
+wind,Evening peak,mw,Earlier miss,High,2,2256.835,1917.08,2596.59,2256.835,0.0,0.0
+wind,Evening peak,mw,Forecast size,Low,2,423.99,0.0,847.98,423.99,1.0,0.0
+wind,Evening peak,mw,Forecast size,Medium,10,1882.9,1194.649,2545.582,2003.695,0.3,0.1
+wind,Evening peak,mw,Forecast size,High,2,1317.865,718.65,1917.08,1317.865,0.5,0.0
+wind,Evening peak,pct,ERCOT,Low,2,9.866,2.334,17.397,9.866,,
+wind,Evening peak,pct,ERCOT,Medium,10,11.797,6.993,16.524,14.095,,
+wind,Evening peak,pct,ERCOT,High,2,13.175,0.0,26.35,13.175,,
+wind,Evening peak,pct,Earlier miss,Low,2,0.0,0.0,0.0,0.0,,
+wind,Evening peak,pct,Earlier miss,Medium,10,14.666,10.034,19.171,15.943,,
+wind,Evening peak,pct,Earlier miss,High,2,8.699,0.0,17.397,8.699,,
+wind,Evening peak,pct,Forecast size,Low,2,4.201,2.334,6.067,4.201,,
+wind,Evening peak,pct,Forecast size,Medium,10,13.949,8.538,19.11,16.3,,
+wind,Evening peak,pct,Forecast size,High,2,8.08,0.0,16.161,8.08,,
+wind,Morning peak,mw,ERCOT,Low,2,1030.325,0.0,2060.65,1030.325,0.5,0.0
+wind,Morning peak,mw,ERCOT,Medium,7,591.124,114.823,1230.414,229.99,0.857,0.0
+wind,Morning peak,mw,ERCOT,High,5,505.398,43.568,1033.322,217.84,1.0,0.0
+wind,Morning peak,mw,Earlier miss,Low,2,777.685,573.77,981.6,777.685,1.0,0.0
+wind,Morning peak,mw,Earlier miss,Medium,7,451.273,31.12,1008.91,0.0,0.857,0.0
+wind,Morning peak,mw,Earlier miss,High,5,802.246,45.998,1743.25,229.99,0.8,0.0
+wind,Morning peak,mw,Forecast size,Low,2,440.21,0.0,880.42,440.21,1.0,0.0
+wind,Morning peak,mw,Forecast size,Medium,7,268.08,31.12,678.024,0.0,1.0,0.0
+wind,Morning peak,mw,Forecast size,High,5,1193.706,425.828,1961.584,981.6,0.6,0.0
+wind,Morning peak,pct,ERCOT,Low,2,13.804,0.0,27.607,13.804,,
+wind,Morning peak,pct,ERCOT,Medium,7,7.033,1.568,14.049,1.659,,
+wind,Morning peak,pct,ERCOT,High,5,2.17,0.304,4.261,1.521,,
+wind,Morning peak,pct,Earlier miss,Low,2,11.092,9.316,12.868,11.092,,
+wind,Morning peak,pct,Earlier miss,Medium,7,4.875,0.454,12.763,1.521,,
+wind,Morning peak,pct,Earlier miss,High,5,6.275,0.0,16.43,0.0,,
+wind,Morning peak,pct,Forecast size,Low,2,1.668,0.0,3.337,1.668,,
+wind,Morning peak,pct,Forecast size,Medium,7,1.31,0.217,3.041,0.0,,
+wind,Morning peak,pct,Forecast size,High,5,15.036,6.3,23.771,12.868,,
+wind,Off peak,mw,ERCOT,Low,35,1657.603,1107.1,2347.888,1396.38,0.514,0.143
+wind,Off peak,mw,ERCOT,Medium,66,1748.283,1359.842,2191.147,1307.79,0.53,0.167
+wind,Off peak,mw,ERCOT,High,34,2321.201,1594.682,3082.632,1604.16,0.471,0.353
+wind,Off peak,mw,Earlier miss,Low,35,1823.559,1242.948,2518.943,1227.9,0.6,0.229
+wind,Off peak,mw,Earlier miss,Medium,66,1561.09,1222.23,1927.525,1133.585,0.561,0.152
+wind,Off peak,mw,Earlier miss,High,34,2513.739,1785.384,3328.011,2093.705,0.324,0.294
+wind,Off peak,mw,Forecast size,Low,35,1440.333,931.818,1961.896,1039.35,0.6,0.114
+wind,Off peak,mw,Forecast size,Medium,66,1727.118,1344.126,2117.559,1307.79,0.561,0.227
+wind,Off peak,mw,Forecast size,High,34,2585.947,1859.06,3398.145,2285.055,0.324,0.265
+wind,Off peak,pct,ERCOT,Low,35,8.91,6.186,12.112,7.584,,
+wind,Off peak,pct,ERCOT,Medium,66,10.151,7.739,12.907,7.383,,
+wind,Off peak,pct,ERCOT,High,34,10.538,7.434,13.729,7.778,,
+wind,Off peak,pct,Earlier miss,Low,35,10.92,7.281,15.556,6.935,,
+wind,Off peak,pct,Earlier miss,Medium,66,9.468,7.413,11.731,7.569,,
+wind,Off peak,pct,Earlier miss,High,34,9.795,6.595,12.955,7.697,,
+wind,Off peak,pct,Forecast size,Low,35,12.495,8.456,16.82,7.78,,
+wind,Off peak,pct,Forecast size,Medium,66,8.671,6.735,10.663,6.568,,
+wind,Off peak,pct,Forecast size,High,34,9.72,7.056,12.69,8.355,,
+wind,On peak,mw,ERCOT,Low,40,1831.721,1424.497,2236.668,1573.085,0.45,0.2
+wind,On peak,mw,ERCOT,Medium,65,2071.232,1748.14,2417.256,1915.63,0.338,0.231
+wind,On peak,mw,ERCOT,High,30,2292.463,1745.201,2829.293,1989.095,0.3,0.333
+wind,On peak,mw,Earlier miss,Low,40,1896.795,1469.63,2362.301,1809.505,0.425,0.2
+wind,On peak,mw,Earlier miss,Medium,65,2053.732,1748.052,2399.428,1814.51,0.323,0.246
+wind,On peak,mw,Earlier miss,High,30,2243.613,1717.059,2789.751,1881.785,0.367,0.3
+wind,On peak,mw,Forecast size,Low,40,1870.214,1488.116,2259.622,1636.315,0.4,0.175
+wind,On peak,mw,Forecast size,Medium,65,1922.773,1588.016,2257.358,1658.57,0.385,0.215
+wind,On peak,mw,Forecast size,High,30,2562.799,1984.77,3105.736,2426.295,0.267,0.4
+wind,On peak,pct,ERCOT,Low,40,12.425,9.73,15.132,10.816,,
+wind,On peak,pct,ERCOT,Medium,65,13.569,11.092,16.189,11.893,,
+wind,On peak,pct,ERCOT,High,30,12.338,9.094,15.738,10.371,,
+wind,On peak,pct,Earlier miss,Low,40,11.625,9.125,14.336,9.909,,
+wind,On peak,pct,Earlier miss,Medium,65,12.467,10.225,14.837,10.793,,
+wind,On peak,pct,Earlier miss,High,30,15.794,11.94,19.78,13.118,,
+wind,On peak,pct,Forecast size,Low,40,9.72,7.715,11.676,9.255,,
+wind,On peak,pct,Forecast size,Medium,65,11.981,9.826,14.313,10.913,,
+wind,On peak,pct,Forecast size,High,30,19.385,15.197,23.403,17.333,,
