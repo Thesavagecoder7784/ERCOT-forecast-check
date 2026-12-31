@@ -224,3 +224,6 @@ __marimo__/
 
 /data/*
 /docs/company_notes.md
+
+# Charts for the website, rebuilt by 05_site_charts.py
+site_charts/

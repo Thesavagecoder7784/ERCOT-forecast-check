@@ -26,11 +26,22 @@ python 01_download.py      # reports, forecasts and actuals
 python 02_read_pdfs.py     # reports -> data/ratings.csv
 python 03_test_p80.py      # question 1
 python 04_test_ratings.py  # question 2
+python 05_site_charts.py   # charts for the website page
 ```
 
 `01_download.py` needs a free ERCOT account. Register at <https://apiexplorer.ercot.com>, subscribe to the Public API product, copy `.env.example` to `.env` and fill in your username, password and subscription key. The forecast download takes about 20 minutes because ERCOT limits requests to 30 a minute. It can be stopped and restarted; it only fetches what is missing.
 
 Tables land in `results/`, charts in `charts/`.
+
+### Updating the website page
+
+The case study page lives in the website repository at `projects/ercot-check/index.html`. Its two charts are drawn from the tables in `results/`, so after a re-run:
+
+```
+python 05_site_charts.py --page ../thesavagecoder7784.github.io/projects/ercot-check/index.html
+```
+
+That swaps the new charts into the page in place (between its `<!-- chart:hour -->` and `<!-- chart:tier -->` markers) and prints the headline figures. The numbers in the page's text are written by hand: compare them with the printout and edit any that changed, then commit and push the website repository.
 
 ## Data
 
