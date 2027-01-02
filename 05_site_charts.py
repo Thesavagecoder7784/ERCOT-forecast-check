@@ -57,7 +57,9 @@ def hour_svg():
     for h in range(1, 25, 1):
         if h % 3 == 0:
             lab = {3:'3am',6:'6am',9:'9am',12:'noon',15:'3pm',18:'6pm',21:'9pm',24:'midnight'}[h]
-            out.append(f'<text x="{X(h-0.5)+ (Rr-L)/48:.1f}" y="462" text-anchor="middle" class="tk">{lab}</text>')
+            # Each point is an hour ending at h, drawn mid-hour; a clock label
+            # belongs on the boundary, where that hour ends.
+            out.append(f'<text x="{L + h/24*(Rr-L):.1f}" y="462" text-anchor="{'end' if h == 24 else 'middle'}" class="tk">{lab}</text>')
     out.append('</svg>')
     return '\n'.join(out)
 

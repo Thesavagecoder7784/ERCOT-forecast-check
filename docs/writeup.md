@@ -22,9 +22,9 @@ It holds more often than that. All times are Central.
 
 ![How often the 80% estimate held, by hour](../charts/p80_by_hour.png)
 
-**Wind: 84% of hours** (5,376 hours; range 81% to 86%). That is close to the promise and slightly on the cautious side. Overnight, from midnight to 5am, it sits at 78% to 80%. From late morning to late afternoon it sits at 85% to 88%.
+**Wind: 84% of hours** (5,376 hours; range 81% to 86%), measured against HSL, ERCOT's figure for what the wind fleet could have produced. The whole range sits above 80%, so the estimate is a little more cautious than it claims. Between midnight and 5am it held 78% to 80% of the time; between 10am and 5pm, 85% to 88%. Using metered output in the few hours where it is higher than HSL changes the 84% by less than a tenth of a point.
 
-**Solar: 93% to 98% of hours**, depending on how actual output is measured (2,896 hours). In the middle of the day, 11am to 4pm, it is 96% to 99.6% on every measure. An estimate that holds that often is not an 80% estimate. It is closer to a 95% estimate. Around midday it sits about 26% below ERCOT's own middle forecast.
+**Solar: 93% to 98% of hours** (2,896 hours), depending on how actual output is measured: 93% against HSL, 96% against metered output, and 98% against the higher of the two in each hour. In the middle of the day, 10am to 4pm, it is 96% to 99.6% on every measure. An estimate that holds that often is not an 80% estimate. It is closer to a 95% estimate. Around midday it sits about 26% below ERCOT's own middle forecast.
 
 The one exception is the first daylight hour, 6 to 7am, where the solar estimate held in only 60% of 50 hours. The misses there were small, about 40 MW on average.
 
