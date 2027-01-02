@@ -10,7 +10,7 @@ Period covered: 16 May to 25 December 2026. The season runs to 31 December; the 
 ## What I found (16 May to 25 December 2026)
 
 - **Wind P80 held in 84% of hours** (95% interval 81% to 86%). Close to the promise, slightly cautious.
-- **Solar P80 held in 93% to 98% of hours**, depending on how actual output is measured; 96% to 99.6% at midday. Far more cautious than an 80% label implies.
+- **Solar P80 held in 92% to 98% of hours**, depending on how actual output is measured; 96% to 99.6% at midday. Far more cautious than an 80% label implies.
 - **The solar rating carries real signal, about as much as a simple rule.** On peak, the worst miss averages 3.3% of the day's peak forecast on Low days and 10.5% on High days. Rank correlation 0.40 (0.23 to 0.54) in percentage terms and 0.26 (0.09 to 0.43) in MW; fewer than 1 random shuffle in 5,000 does as well. Rating low-forecast days High scores 0.33 and 0.15, and ERCOT's lead over it is not clear (the rule matches or beats it in 15% and 6% of resamples).
 - **No evidence the wind rating adds anything beyond forecast size.** Rank correlation 0.00 (-0.17 to 0.16) in percentage terms and 0.13 (-0.04 to 0.30) in MW, against 0.29 and 0.15 for the forecast-size rule.
 

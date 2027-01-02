@@ -5,7 +5,7 @@ ERCOT runs the Texas grid. Each day it publishes a "safe" estimate for wind and 
 So I ran one, for 16 May to 25 December 2026. Three findings.
 
 1. The wind estimate held 84% of the time. That is close to the promise.
-2. The solar estimate held 93% to 98% of the time. It is far more cautious than the label says.
+2. The solar estimate held 92% to 98% of the time. It is far more cautious than the label says.
 3. On "High" solar days, misses were two to three times those on "Low" days. A simple rule, rating low-forecast days as risky, did nearly as well. For wind, the rating added nothing I could measure, and the same simple rule did better.
 
 Seven months is a short record, so this is a first check rather than a verdict.
