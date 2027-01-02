@@ -1,6 +1,6 @@
 # Pre-registration: the live phase, 5 January to 31 March 2027
 
-**Status: DRAFT until this line reads "Locked" and the file is on `main`.** The commit that locks it is the public record that every rule below was fixed before the data it is tested on. Nothing in this file changes after that commit; any later change goes in a dated "Deviations" section at the bottom, with the reason.
+**Status: Locked.** The lock date is the date of the commit that put this file on `main`; that commit is the public record that every rule below was fixed before the data it is tested on. Nothing in this file changes after that commit; any later change goes in a dated "Deviations" section at the bottom, with the reason.
 
 ## Why
 
@@ -54,12 +54,10 @@ Each is reported as pass, fail or inconclusive, with the number and its interval
 
 ## My own daily forecasts
 
-**[Prabhat to confirm before locking: this section is my recommendation for the two targets.]**
+Every day, by 9:00 Central, an automatic job publishes, for the next operating day:
 
-Each weekday, by 9:00 Central, an automatic job publishes, for the next operating day:
-
-1. **Target 1: my own 80% estimate** for wind and for solar, every hour. It is ERCOT's day-ahead P50 scaled by a factor learned from the previous 60 days, per source and hour, set so that it would have held in 80% of those hours. Graded by hit rate (aim: 80%) and by quantile (pinball) loss at the 20th percentile against ERCOT's P80. I win if my hit rate is closer to 80% and my loss is lower.
-2. **Target 2: my own risk rating** (Low, Medium or High) for wind and for solar, on peak, using ERCOT's MW thresholds (Medium from 1,500 MW, High above 3,000 MW) applied to my expected miss. Graded with the same Spearman score as ERCOT's rating, on the same days.
+1. **Target 1: my own 80% estimate** for wind and for solar, every hour. It is ERCOT's latest P50 multiplied by a factor, one per source and hour of day, equal to the 20th percentile of (`avail` / day-ahead P50) over the previous 60 days with actuals, counting only hours where P50 is at least 100 MW. Hours where P50 is under 100 MW get ERCOT's own P80. Graded on the same hours and rules as question 1, by hit rate (aim: 80%) and by quantile (pinball) loss at the 20th percentile, beside ERCOT's P80. **I beat ERCOT** if my hit rate is closer to 80% **and** my loss is lower; if only one holds, it is a split.
+2. **Target 2: my own risk rating** (Low, Medium or High) for wind and for solar, on peak. My expected miss is the day's largest on-peak P50 times the median on-peak percentage miss over the previous 60 days with actuals, same source. ERCOT's thresholds turn it into a rating: Medium from 1,500 MW, High above 3,000 MW. Graded with the same Spearman score as ERCOT's rating, percentage miss as the headline, on the days both exist. **I beat ERCOT** if my score is higher.
 
 Each forecast is committed to this repository before 10:00 Central; the commit time is the proof. A day the job fails counts as a missed forecast and is shown as missing, never filled in later.
 
