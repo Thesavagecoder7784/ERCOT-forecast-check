@@ -39,7 +39,7 @@ def hour_svg():
             cls = 'ref' if v == 80 else 'grid'
             out.append(f'<line x1="{L}" x2="{Rr}" y1="{Y(v):.1f}" y2="{Y(v):.1f}" class="{cls}"/>')
             out.append(f'<text x="{L-8}" y="{Y(v)+4:.1f}" text-anchor="end" class="tk">{v}%</text>')
-        if src == 'wind':
+        if src == 'solar':  # the wind points sit on the line, so the label goes where there is room
             out.append(f'<text x="{Rr}" y="{Y(80)-6:.1f}" text-anchor="end" class="reflab">promised: 80%</text>')
         rows = [r for r in cov if r['source']==src and r['slice']=='hour_ending']
         pts = []
