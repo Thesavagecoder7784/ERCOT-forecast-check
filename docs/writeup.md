@@ -24,7 +24,7 @@ It holds more often than that. All times are Central.
 
 **Wind: 84% of hours** (5,376 hours; range 81% to 86%), measured against HSL, ERCOT's figure for what the wind fleet could have produced. The whole range sits above 80%, so the estimate is a little more cautious than it claims. Between midnight and 5am it held 78% to 80% of the time; between 10am and 5pm, 85% to 88%. Using metered output in the few hours where it is higher than HSL changes the 84% by less than a tenth of a point.
 
-**Solar: 93% to 98% of hours** (2,896 hours), depending on how actual output is measured: 93% against HSL, 96% against metered output, and 98% against the higher of the two in each hour. In the middle of the day, 10am to 4pm, it is 96% to 99.6% on every measure. An estimate that holds that often is not an 80% estimate. It is closer to a 95% estimate. Around midday it sits about 26% below ERCOT's own middle forecast.
+**Solar: 92% to 98% of hours** (2,896 hours), depending on how actual output is measured: 92% against HSL, 96% against metered output, and 98% against the higher of the two in each hour. In the middle of the day, 10am to 4pm, it is 96% to 99.6% on every measure. An estimate that holds that often is not an 80% estimate. It is closer to a 95% estimate. Around midday it sits about 26% below ERCOT's own middle forecast.
 
 The one exception is the first daylight hour, 6 to 7am, where the solar estimate held in only 60% of 50 hours. The misses there were small, about 40 MW on average.
 
@@ -63,7 +63,7 @@ Solar: 24 Low, 58 Medium and 53 High days. Wind: 40, 65 and 30.
 
 Three findings.
 
-1. **The solar rating carries real signal.** Misses on High days are two to three times those on Low days. When I shuffled the ratings at random, fewer than 1 shuffle in 5,000 scored as well as the real ones. It clearly beats the earlier-miss rule.
+1. **The solar rating carries real signal.** Misses on High days are about three times those on Low days as a share of the forecast, and twice in megawatts. When I shuffled the ratings at random, fewer than 1 shuffle in 5,000 scored as well as the real ones. It clearly beats the earlier-miss rule.
 2. **Much of that signal is the same as "low forecast, more uncertain".** The forecast-size rule scores 0.33 against ERCOT's 0.40 in percentage terms, and 0.15 against 0.26 in megawatts. ERCOT is ahead on both, but not clearly: in resampling, the simple rule matched or beat it 15% of the time in percentages and 6% of the time in megawatts. The percentage score also flatters both, because dividing by a small forecast inflates the misses on cloudy days.
 3. **For wind, the rating does not pick out the risky days, even though they can be picked out.** In percentage terms, Low, Medium and High wind days missed by about the same amount (score 0.00), and a random shuffle did as well as the real ratings about half the time. Yet the simple forecast-size rule scores 0.29: low-wind days miss by a bigger share. Some of that is the small-forecast effect described above, but it means there is risk to find. In megawatts the rating scores 0.13 and the forecast-size rule 0.15.
 
